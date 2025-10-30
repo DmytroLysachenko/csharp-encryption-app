@@ -1,0 +1,11 @@
+﻿@page
+@model IndexModel
+@{
+    ViewData["Title"] = "Home page";
+}
+
+<form method="post" enctype="multipart/form-data">
+    <input type="file" asp-for="UploadedFile"/>
+    <button formaction="/?handler=Encrypt">Encrypt</button>
+    <button formaction="/?handler=Decrypt">Decrypt</button>
+</form>
